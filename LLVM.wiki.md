@@ -1,0 +1,1 @@
+See this tech report for details: [link](http://www.cercs.gatech.edu/tech-reports/tr2009/git-cercs-09-18.pdf)
