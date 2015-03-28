@@ -11,9 +11,13 @@ You may want to have a look [here](http://barefeg.wordpress.com/2012/06/16/how-t
 The following compiler tools are required (tested):
 
   * C++ Compiler (GCC 4.7.3)
+    * GCC 4.8 version can be supported, but may CUDA 4.2 may only work with GCC 4.8
   * Lex Lexer Generator (Flex 2.5.35)
-  * YACC Parser Generator (Bison 2.4.1)
+  * YACC Parser Generator (Bison 2.5.1)
+    * The default version of bison in Ubuntu 14.04 is higher than 2.5.1 which is not supported by GPUOcelot.
   * SCons
+  * CUDA 4.2
+    * CUDA 5.0 and CUDA 5.5 can be supported, but regression tests may fail.
 
 ### Libraries
 
@@ -39,7 +43,7 @@ Ocelot is rigorously tested on 64-bit Ubuntu 11.04 using GCC-4.5. We strive to b
 
 ### CPU Target
 
-The CPU target requires LLVM to be installed.  We are currently working with the latest LLVM so you will need to installed it from subversion. http://llvm.org/docs/GettingStarted.html#checkout
+The CPU target requires LLVM to be installed. Ocelot has been tested with [LLVM release 3.4](http://llvm.org/releases/download.html#3.4).
 
 ### GPU Target
 
