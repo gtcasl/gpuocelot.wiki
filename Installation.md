@@ -39,7 +39,7 @@ The following external library headers are required to be on your search path:
 
 We require a compiler that supports parts of the upcoming C++0x standard.
 
-Ocelot is rigorously tested on 64-bit Ubuntu 11.04 using GCC-4.5. We strive to be ANSI C++ compliant, but only the specified systems is actively tested.
+Ocelot is rigorously tested on 64-bit Ubuntu 12.04.1 LTS using GCC-4.6.3. We strive to be ANSI C++ compliant, but only the specified systems is actively tested.
 
 ### CPU Target
 
@@ -53,10 +53,10 @@ The GPU target requires a CUDA enabled driver to be installed and on your librar
 
 ### Ocelot
 
-#### From Subversion
+#### From Github
 
-Checkout Ocelot from subversion:
-  * svn checkout http://gpuocelot.googlecode.com/svn/trunk/ gpuocelot
+Checkout Ocelot from github:
+  * git clone https://github.com/gtcasl/gpuocelot.git
 
 _Optionally_: Install boost
   * sudo apt-get install libboost-all-dev
