@@ -24,6 +24,7 @@ The following compiler tools are required (tested):
 The following libraries are required to be installed:
 
   * boost\_system (1.49)
+    * Ocelot does not work with boost version > 1.49
   * boost\_filesystem (1.49)
   * boost\_serialization (1.49)
   * GLEW (optional for GL interop) (1.5)
