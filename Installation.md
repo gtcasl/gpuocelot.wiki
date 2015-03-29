@@ -11,7 +11,7 @@ You may want to have a look [here](http://barefeg.wordpress.com/2012/06/16/how-t
 The following compiler tools are required (tested):
 
   * C++ Compiler (GCC 4.7.3)
-    * GCC 4.8 version can be supported, but may CUDA 4.2 may only work with GCC 4.8
+    * GCC 4.8 version can be supported, but may CUDA 4.2 may not work with GCC 4.8
   * Lex Lexer Generator (Flex 2.5.35)
   * YACC Parser Generator (Bison 2.5.1)
     * The default version of bison in Ubuntu 14.04 is higher than 2.5.1 which is not supported by GPUOcelot.
