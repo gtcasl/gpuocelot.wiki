@@ -59,6 +59,9 @@ The GPU target requires a CUDA enabled driver to be installed and on your librar
 Checkout Ocelot from github:
   * git clone https://github.com/gtcasl/gpuocelot.git
 
+Checkout Hydrazine submodule under /path/to/gpuocelot:
+  * git submodule init; git submodule update;
+
 _Optionally_: Install boost
   * sudo apt-get install libboost-all-dev
 
