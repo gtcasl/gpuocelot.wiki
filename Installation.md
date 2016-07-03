@@ -44,7 +44,7 @@ Ocelot is rigorously tested on 64-bit Ubuntu 12.04.1 LTS using GCC-4.6.3. We str
 
 ### CPU Target
 
-The CPU target requires LLVM to be installed. Ocelot has been tested with [LLVM release 3.4](http://llvm.org/releases/download.html#3.4).
+The CPU target requires LLVM to be installed. Ocelot has been tested with [LLVM release 3.4](http://llvm.org/releases/download.html#3.4). Anything newer than 3.4 won't work, see [#102](https://github.com/gtcasl/gpuocelot/issues/102).
 
 ### GPU Target
 
